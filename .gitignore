@@ -8,3 +8,7 @@ dist/
 apps/native/ios/
 apps/native/android/
 packages/backend/convex/_generated/
+
+# skills.sh (npx skills) installs stay local
+skills-lock.json
+.skill-lock.json
